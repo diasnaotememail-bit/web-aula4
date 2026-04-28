@@ -1,4 +1,4 @@
-# Aula 4 - WEB
+# Aula 4 WEB
 
 ## Meus Exercícios
 * [Supermercado](supermercado.html)
